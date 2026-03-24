@@ -1,0 +1,14 @@
+/* Import Design System */
+@import './styles/theme.css';
+@import './styles/components.css';
+
+/* Override any specific index styles if needed */
+body {
+  background-color: var(--color-bg);
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
